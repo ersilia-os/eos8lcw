@@ -23,8 +23,8 @@ Output:
 Output Dimension: 19
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Staphylococcus 
-  aureus from 18 ChEMBL- and PubChem-trained sub-models, plus a quality-weighted
-  consensus score.
+  aureus from 18 ChEMBL- and PubChem-trained sub-models, plus a
+  consensus score weighted by sub-model performance and training-set size.
 Tag:
   - Gram-positive bacteria
   - ESKAPE
