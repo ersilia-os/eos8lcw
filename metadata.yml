@@ -22,10 +22,10 @@ Output:
   - Score
 Output Dimension: 19
 Output Consistency: Fixed
-Interpretation: Rank score (calibrated against 50K drug-like molecules; 0.65 beats 99% of 
-  them) for antimicrobial activity against Staphylococcus aureus from 18 
-  ChEMBL- and PubChem-trained sub-models, plus a consensus score weighted by 
-  sub-model performance and training-set size.
+Interpretation: Rank score (calibrated against 50K drug-like molecules; 0.65 
+  beats 99% of them) for antimicrobial activity against Staphylococcus aureus 
+  from 18 ChEMBL- and PubChem-trained sub-models, plus a consensus score 
+  weighted by sub-model performance and training-set size.
 Tag:
   - Gram-positive bacteria
   - ESKAPE
@@ -52,7 +52,7 @@ Docker Architecture:
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos8lcw_v1.sif
 Model Size: 1253.0
-Environment Size: 7954.0
+Environment Size: 7967.0
 Image Size: 4014.64
 Computational Performance 1: 59.05
 Computational Performance 2: 49.38
